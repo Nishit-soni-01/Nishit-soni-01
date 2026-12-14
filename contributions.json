@@ -1,6 +1,6 @@
 {
-  "total_contributions": 557,
-  "streak": 5,
+  "total_contributions": 554,
+  "streak": 6,
   "active_days": 256,
   "busiest_day": "Saturday",
   "months": [
@@ -50,14 +50,10 @@
     },
     {
       "label": "Dec",
-      "total": 11
+      "total": 12
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-14",
-      "count": 4
-    },
     {
       "date": "2025-12-15",
       "count": 0
@@ -1512,6 +1508,10 @@
     },
     {
       "date": "2026-12-13",
+      "count": 1
+    },
+    {
+      "date": "2026-12-14",
       "count": 0
     }
   ]
